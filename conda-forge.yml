@@ -1,5 +1,5 @@
 bot:
-  inspection: update-grayskull
+  inspection: update
 provider:
   win: azure
 conda_forge_output_validation: true
